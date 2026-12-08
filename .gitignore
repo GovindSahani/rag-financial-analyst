@@ -1,0 +1,7 @@
+data/
+qdrant_data/
+runs/
+.env
+__pycache__/
+.venv/
+.idea/
